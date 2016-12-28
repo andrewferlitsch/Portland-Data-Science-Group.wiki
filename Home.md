@@ -8,8 +8,11 @@
 
 **Sprint 2 - End Dec. 25**
 
-1. Break up the existing_questions.sql into individual files based on category.
-2. Create 20 new questions/answers
-3. Load existing and new questions into fresh database
-4. view them using the admin form (select Load and then List). Look for problems or ways to improve the List function of the admin form.
-5. TBA
+1. DONE Break up the existing_questions.sql into individual files based on category.
+2. DONE Load existing and new questions into fresh database
+3. DONE view them using the admin form (select Load and then List). Look for problems or ways to improve the List function of the admin form.
+4. DONE Prototype a new admin form
+
+**Sprint 3 - End Jan. 1**
+
+1. Create 20 new questions/answers
