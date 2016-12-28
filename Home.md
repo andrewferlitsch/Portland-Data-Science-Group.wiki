@@ -3,7 +3,8 @@
 **Sprint 3 - End Jan. 1**
 
 1. Create 20 new questions/answers
-2. TBD
+2. Continue developing Admin Form
+3. Start backend infrastructure for user and admin login.
 
 **Sprint 2 - End Dec. 25**
 
