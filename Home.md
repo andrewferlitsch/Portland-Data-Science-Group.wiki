@@ -1,10 +1,9 @@
+# # INTERVIEW APPLICATION DEVELOPMENT
 
-**Sprint 1 - End Dec. 18**
+**Sprint 3 - End Jan. 1**
 
-1. DONE Setup Access to AWS
-2. DONE Setup PHP/MySQL on DEV box
-3. DONE Create 20 new answers
-4. DONE Extract 250 questions from hardcoded list in controllers.
+1. Create 20 new questions/answers
+2. TBD
 
 **Sprint 2 - End Dec. 25**
 
@@ -13,6 +12,9 @@
 3. DONE view them using the admin form (select Load and then List). Look for problems or ways to improve the List function of the admin form.
 4. DONE Prototype a new admin form
 
-**Sprint 3 - End Jan. 1**
+**Sprint 1 - End Dec. 18**
 
-1. Create 20 new questions/answers
+1. DONE Setup Access to AWS
+2. DONE Setup PHP/MySQL on DEV box
+3. DONE Create 20 new answers
+4. DONE Extract 250 questions from hardcoded list in controllers.
