@@ -1,4 +1,8 @@
 ## Interview Application - Agile Methodology with Extreme Programming
+* Short Development Releases
+* Code Reviews
+* Extensive Unit Testing
+* Delay Features until needed
 
 ## SPRINTS
 
